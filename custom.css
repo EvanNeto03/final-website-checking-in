@@ -1,0 +1,150 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+body
+{background-color: 
+#fcf7f7
+;}
+
+.bg-light1
+{background-color: 
+#fcf7f7
+;}
+
+.bg-oppose
+{background-color: #feffa0;}
+
+
+.parallax {
+  /* The image used */
+    background-image: url(assets/hero.png);
+
+  /* Full height */
+  height: 100%;
+
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+    background-size: cover;}
+
+.bodytext
+{font-family: Poppins; 
+    font-size: 1.2em; 
+    color: #242526;
+}
+ 
+
+h1
+{font-family: Poppins; 
+    font-size:3.3em; 
+    font-weight: 800;
+    color: darkblue;}
+
+
+h2
+{font-family: Poppins; 
+    font-size:2.5em; 
+    font-weight: bolder;
+    color: darkblue;}
+
+
+#hero
+{padding-top: 600px; padding-bottom: 50px;
+    background-image: url("assets/hero.png"); background-size: cover;}
+
+.box1 {background-color: white;
+    height:200px;
+    margin-bottom: -125px;
+padding-left: 35px; padding-top: 25px; padding-bottom: 15px;
+    box-shadow: 10px 5px 5px rgba(0, 0, 0, 0.5);}
+
+.box3
+    {background-color:#00008b;
+height:500px;
+}
+
+.parent-image
+{position: relative;
+top: 0;
+left: 0;}
+
+.virginia-resorts {
+  position: relative;
+  top: 0;
+  left: 400px;
+  border: 1px red solid;
+}
+
+.hover-1-wrapper
+{background-image: url(assets/popup-1.png);
+position: relative;
+  top: -305px;
+  left: 838px;
+  border: 0px green solid;
+}
+
+
+.popup-1 {
+  position: absolute;
+  top: 5px;
+  left: -5px;
+  border: 1px green solid;
+}
+
+.popup-1b {
+  top: 15px;
+  left: 5px;
+  border: 1px green solid;
+position: absolute;
+    opacity:0%;
+transition: 0.6s;
+height: 0;
+}
+
+.hover-1-wrapper:hover .popup-1b
+{
+opacity: 100%;
+  position: absolute;
+  top: -60px;
+  left: -350px;
+  border: 1px green solid;
+height: 150px;
+}
+
+.accordion
+{width:100%;}
+
+.img-button:hover
+{opacity:80%;}
+
+
+.img-button-title
+{text-align: left;
+font-size: 1.8em;
+font-weight: Bold;}
+
+
+
+/* {background-image: url('assets/popup-1b.png');} */
+
+#directory
+{margin-top: 175px; margin-bottom: 150px;}
+
+#directory2, #directory3, #directory4, #directory5
+{margin-top: 150px; margin-bottom: 150px;}
+
+.zoom-img
+{transition: transform 0.3s ease-in-out;}
+
+.zoom-img:hover
+{transform: scale(1.15);}
+
+
+
+#info
+{margin-top: 175px;}
+
+.virginia-resortsu
+{display: block;
+    margin: 0 auto;
+    transform: translateX(400px);}
